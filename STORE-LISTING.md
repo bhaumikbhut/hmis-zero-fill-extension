@@ -33,7 +33,7 @@ English
 - Does not use or transfer user data to determine creditworthiness or for lending.
 - Data handling disclosure: the extension locally reads the selected reporting month and visible HMIS indicator form fields to identify blank editable monthly values, then writes `0` into those fields only after the user clicks its button. No form data is transmitted or stored by the extension.
 - Data types: health information and website/form content (processed locally only).
-- Hosted privacy policy URL: **add the public URL for `privacy-policy.html` before submitting**.
+- Hosted privacy policy URL: <https://gist.github.com/bhaumikbhut/335d13052a0388b166655503427ce4d5>
 - Support contact: `bhutbhaumik@gmail.com`.
 
 ## Required listing media
