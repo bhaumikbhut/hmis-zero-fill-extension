@@ -35,5 +35,4 @@ Chrome's Extensions page.
 
 ## Contact
 
-For privacy questions, contact **bhutbhaumik@gmail.com**. This policy must be
-hosted at a public URL before submitting the Chrome Web Store listing.
+For privacy questions, contact **bhutbhaumik@gmail.com**.
