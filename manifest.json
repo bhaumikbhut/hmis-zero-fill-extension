@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "HMIS Blank Zero Filler",
+  "version": "1.0.1",
+  "description": "Fill blank editable month-value fields with zero on the HMIS monthly service delivery form.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://www.hmis.mohfw.gov.in/*"],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
